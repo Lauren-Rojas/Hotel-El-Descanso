@@ -1,0 +1,656 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* transition: 0.5s; */
+    font-family: sans-serif;
+}
+.sriracha-regular{
+  font-family: "Sriracha" ;
+  font-weight: 400;
+  font-style: normal;
+}
+html{
+    font-size: 15px;
+}
+body{
+    background-color: antiquewhite;
+}
+li,a{
+    list-style-type: none;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+.tipo{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+
+/* #region HEADER */
+header{
+    width: auto;
+    height: 80vh;
+    background-image: url(../imagenes/headerFoto.webp);
+    background-position: center;
+    background-size: cover;
+}
+.menuNav label img{
+    position: absolute;
+    right: 25px;
+    top: 35px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2a2e1cf4;
+    width: 100%;
+    height: auto;
+    padding: 1.5rem;
+    position: fixed;
+    z-index: 100;
+}
+.menuHamburguesa{
+	width: 100%;
+}
+
+header input, header #menuHamburguesa ul{
+    width: 100%;
+    height: auto;
+    line-height: 2.5;
+    padding: 1rem;
+    position: absolute;
+    right: 0px;
+    top: 104px;
+	display: none;
+    background-color: #c85a0cde;
+}
+
+header input:checked ~ #menuHamburguesa ul{
+	display: block;
+}
+
+#menuHamburguesa li{
+	border-bottom: 1px solid #dcd5d0;
+}
+/* #endregion HEADER */
+
+
+/* #region INFO-SECTION */
+#info{
+    background-color: #2A2E1C;
+    text-align: center;
+    color: #fff;
+    padding: 2rem;
+}
+#textinfop{
+  margin: 1rem;  
+}
+
+#rowVector{
+    display: flex;
+    flex-direction: column;
+}
+
+.vector{
+    padding: 1rem;
+    margin: 1rem;
+    border-bottom: 1px solid #C8590C;    
+    border-radius: 0.7rem;
+}
+
+.vector h2{
+    margin: 0.5rem;
+    color: #ff6a00;
+}
+/* #endregion INFO-SECTION */
+
+
+/* #region MAIN */
+main{
+    background-image: url(../imagenes/fondo.webp);
+    background-size: cover;
+    padding: 2rem;
+    color: #2A2E1C;
+}
+
+#actividades{
+    gap: 1rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+    cursor: pointer;
+}
+.acomodo h3{
+    color: #C8590C;
+}
+
+.card{
+    height: auto;
+	width: auto;	
+	border: 1px solid #2A2E1C;
+    border-radius: 10px;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+.card h3{
+    padding: 0.5rem;
+    text-align: center;
+}
+.card p{
+    padding: 0.5rem;
+}
+
+/* #endregion MAIN */
+
+
+/* #region RELLENO */
+#rellenoTour{
+    background-color: #2A2E1C;
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+}
+
+#comidaGrid{
+    display: grid;
+    grid-template-rows: 60% 40%;
+    width: 80vw;
+    height: 50rem;
+    border: 2px solid #C8590C;
+    border-radius: 1rem;
+    color: #fff;
+    margin: 0 auto;
+}
+#comidaGrid #img{
+    background-image: url(../imagenes/food1.webp);
+    background-size: cover;
+    background-position: center;
+    border-top-left-radius: 0.9rem;
+    border-top-right-radius: 0.9rem;
+}
+
+#gridTxt{
+    padding: 2rem;
+}
+#gridTxt p{
+    padding: 1.3rem 0;
+}
+#gridTxt button{
+    padding: 1rem;
+    background-color: #C8590C;
+    border: none;
+    border-radius: 1rem;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+}
+/* #endregion RELLENO */
+
+
+/* #region HABITACIONES */
+#habitaciones{
+    background-image: url(../imagenes/fondo.webp);
+    background-size: cover;
+    padding: 2rem;
+    color: #2A2E1C;
+}
+#gridHabitaciones{
+    gap: 1rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+    cursor: pointer;
+}
+.gridHabitaciones{
+	width: 100%;
+    height: auto;
+    color: #fff;
+    border-radius: 10px;
+    padding: 1rem;
+    background-color: #2a2e1c98;
+}
+.gridHabitaciones {
+    transition: background-color 0.3s ease, border 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.gridHabitaciones:hover {
+    background-color: #2a2e1c;
+}
+
+.gridHabitaciones:hover h3, 
+.gridHabitaciones:hover .personasLimite {
+    background-color: #394217;
+    transition: 0.3s;
+}
+
+.gridHabitaciones img{
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+    margin-bottom: 0.5rem;
+}
+.gridHabitaciones .description{
+    margin: 1rem 0;
+}
+.gridHabitaciones h3 , .gridHabitaciones .personasLimite{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 35vw;
+    color: #ffffff;
+    background-color: #2A2E1C;
+    padding: 0.5rem;
+    border-radius: 3rem;
+    /* margin: 0 auto; */
+}
+.gridHabitaciones h3{
+    margin: 0 auto;
+    width: 45vw;
+}
+.textbox{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.textbox button{
+    font-size: 1.2rem;
+    color: #fff;
+    border-radius: 2rem;
+    border: none;
+    background-color: #C8590C;
+    margin-top: 1rem;
+    padding: 1rem;
+}
+
+
+/* #endregion HABITACIONES */
+
+
+/* #region FORMULARIO */
+#formulario{
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+    background-color: #2A2E1C;
+    color: #fff;
+}
+
+#formularioGrid{
+    width: 100%;
+    height: 54rem;
+    display: grid;
+    grid-template-rows: 38% 62%; 
+    border: 2px solid #C8590C;
+    border-radius: 1rem;
+}
+
+#formText{
+    background-color: #C8590C;
+    padding: 2rem;
+    border-top-left-radius: 0.7rem;
+    border-top-right-radius: 0.7rem;
+}
+
+form{
+    padding: 1.3rem;
+}
+
+#formularioGrid form h2{
+    margin-bottom: 1rem;
+}
+#fechas{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+#nombreCorreo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.input{
+    padding: 0.4rem;
+    margin-top: 0.4rem;
+    border: 2px solid #000;
+    border-radius: 5px;
+
+    &:hover{
+        border: 2px solid #C8590C;
+    }
+
+    &:focus{
+        outline: 3px solid #C8590C;
+        border: 2px solid transparent;
+    }
+
+    /* &:invalid{
+        outline: 2px solid red;
+        border: 2px solid transparent;
+        color: red;
+    } */
+}
+
+input[type='radio']{
+    &:checked + label{
+        color: #ffffff76;
+        font-weight: bold;
+        border: none;
+    }
+}
+
+#formularioGrid form #enviar{  
+    width:100%;
+    font-size: 1.2rem;
+    color: #fff;
+    border-radius: 2rem;
+    border: none;
+    background-color: #C8590C;
+    margin-top: 1rem;
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+/* #endregion FORMULARIO */
+
+
+/* #region MAPA */
+#mapa{
+    width: 100%;
+    height: auto;
+    padding: 2rem;
+    background-color: #2a2e1cd4;
+}
+#mapa h2{
+    color: #fff;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#mapa iframe{
+    width: 100%;
+    height: 25rem;
+}
+/* #endregion MAPA */
+
+
+/* #region FOOTER */
+footer{
+    width: 100%;
+    height: auto;
+    background-color: #2A2E1C;
+    padding: 1rem;    
+}
+footer picture{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#footerUL{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+}
+footer ul{
+    line-height: 2;
+    margin: 0.8rem 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 80vw;
+    height: auto;    
+}
+footer #redes, footer p{
+    padding: 1rem;
+    text-align: center;
+    color: #fff;
+}
+#redes i{
+    padding: 0 1rem;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+#redes i:hover{
+    color: #C8590C;
+    font-size: 2rem;
+}
+/* #endregion FOOTER */
+
+
+
+@media (min-width:768px){
+
+    /* #region HEADER */
+    header label{
+		display: none;
+	}
+	header #menuHamburguesa ul{
+		display: block;
+        background-color: #c85a0c00;
+        position: relative;
+        line-height: 1.5;
+        top: 10px;
+        padding: 0rem;
+	}
+
+	#menuHamburguesa ul li{
+		display: inline-block;
+		margin: 0.5rem;	
+        border-bottom: 1px solid #C8590C;
+	}
+    /* #endregion HEADER */
+
+    /* #region MAIN */
+    #rowVector{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .vector{
+        border-top: 1px solid #C8590C;
+    }
+
+    #actividades{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        text-align: center;
+    }
+    .acomodo{
+        width: 100%;
+        height: 12rem;
+        display: grid;
+        grid-template-rows: 37% 63%;
+        justify-content: start;
+        align-items: center;
+    }
+    #comidaGrid{
+        width: 90%;
+        height: 30rem;
+        display: grid;
+        grid-template-columns: 60% 40%;
+        grid-template-rows: auto;
+    }
+    #comidaGrid #img{
+        border-top-left-radius: 0.9rem;
+        border-top-right-radius: 0rem;
+        border-bottom-left-radius: 0.9rem;
+        height: 100%;
+    }
+    #gridTxt{
+        padding-top: 6rem ;
+    }
+
+    #gridTxt p{
+        margin: 1rem 0;
+    }
+    /* #endregion MAIN */    
+
+    /* #region HABITACIONES */
+    #gridHabitaciones{
+        flex-direction: row;
+    }
+    .gridHabitaciones{
+        width: 100%;
+        height: auto;
+    }
+    .description{
+        width: 100%;
+        height: 10.2rem;
+        font-size: 1rem;
+    }
+    .gridHabitaciones h3 , .gridHabitaciones .personasLimite{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 15vw;
+        color: #ffffff;
+        background-color: #2A2E1C;
+        padding: 0.5rem;
+        border-radius: 3rem;
+    }
+    .gridHabitaciones h3{
+        margin: 0 auto;
+        width: 18vw;
+    }
+    .textbox button{
+        font-size: 1rem;
+        margin-top: 1rem;
+        padding: 0.7rem;
+    }
+    /* #endregion HABITACIONES */
+
+    #formularioGrid{
+        width: 100%;
+        height: 29rem;
+        display: grid;
+        grid-template-columns: 40% 60%;
+        grid-template-rows: auto;
+    }
+
+    #formText{
+        padding: 3rem;
+        border-top-left-radius: 0.7rem;
+        border-bottom-left-radius: 0.7rem;
+        border-top-right-radius: 0;
+    }
+
+    #nombreCorreo{
+        display: flex;
+        /* justify-content: space-between; */
+        gap: 0.4rem;
+        flex-direction: row;
+        margin-bottom: 1rem;
+    }
+
+    /* #region FOOTER */
+    footer ul {
+        width: 90vw;
+    }
+
+    footer ul li{
+        margin: 0 20px;
+    }
+    #redes .fa{
+        font-size: 2.2rem;
+    }  
+    /* #endregion FOOTER */
+
+}
+
+@media (min-width:992px) {
+
+    .vector{
+        border-top: none;
+    }
+
+    #actividades{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(1 ,1fr);
+        text-align: center;
+    }
+    .description{
+        width: 100%;
+        height: 6.5rem;
+        font-size: 1.1rem;
+    }
+
+    /* formulario */
+    #formularioGrid{
+        margin: 0 auto;
+        width: 80vw;
+        height: 29rem;
+        display: grid;
+        grid-template-columns: 40% 60%;
+        grid-template-rows: auto;
+    }
+
+    form{
+        padding: 1.3rem 3rem;
+    }
+
+    #fechas{
+        display: flex;
+        justify-content:flex-start;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    #nombreCorreo{
+        display: flex;
+        justify-content: flex-start;
+        gap: 0.7rem;
+        margin-bottom: 1rem;
+    }
+
+    /* footer */
+    footer ul {
+        width: 60vw;
+    }
+    #gridTxt{
+        padding-top: 10rem ;
+    }
+    #redes .fa{
+        padding: 0 2rem;
+        font-size: 2.2rem;
+    } 
+}
+
+@media (min-width:1400px){
+
+    .gridHabitaciones{
+        padding: 2rem;
+    }
+    #formularioGrid{
+        margin: 0 auto;
+        width: 60vw;
+        height: 29rem;
+        display: grid;
+        grid-template-columns: 40% 60%;
+        grid-template-rows: auto;
+    }
+
+    form{
+        padding: 1.3rem 4rem;
+    }
+}
